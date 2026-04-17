@@ -1,2 +1,6 @@
 0.0.0.0 http://pornhub.com
 0.0.0.0 www.pornhub.com
+0.0.0.0 https://www.pornhub.com/
+https://www.pornhub.com
+http://pornhub.com
+https://www.pornhub.com
